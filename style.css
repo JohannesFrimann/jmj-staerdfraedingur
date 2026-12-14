@@ -1,0 +1,142 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e8f4fd;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.skjar { text-align: center; padding: 20px; }
+.falid { display: none; }
+
+h1 { font-size: 2.5rem; color: #1e6fb8; }
+
+#stig-hnappar {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.dalkur {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  background: white;
+  padding: 20px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.dalkur h2 { margin: 0 0 8px; color: #1e6fb8; }
+.dalkur .takn {
+  display: inline-block;
+  width: 1.4em;
+  height: 1.4em;
+  line-height: 1.4em;
+  border-radius: 50%;
+  background: #1e6fb8;
+  color: white;
+}
+.dalkur .hnappur { min-width: 200px; }
+
+.hnappur {
+  font-size: 1.4rem;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 12px;
+  background: #1e6fb8;
+  color: white;
+  cursor: pointer;
+  min-width: 260px;
+}
+.hnappur:hover { background: #15558d; }
+
+.litill-hnappur {
+  font-size: 1rem;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.efst {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* Rúðustrikað blað: hver rúða er --r á breidd og hæð */
+.blad {
+  --r: 56px;
+  background-color: white;
+  background-image:
+    linear-gradient(#cde3f5 1px, transparent 1px),
+    linear-gradient(90deg, #cde3f5 1px, transparent 1px);
+  background-size: var(--r) var(--r);
+  padding: var(--r);
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: inline-block;
+}
+
+/* Dæmið: ein tala í hverri rúðu */
+.daemi {
+  display: grid;
+  grid-auto-rows: var(--r);
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+}
+.rada { display: contents; }
+.rudi {
+  width: var(--r);
+  height: var(--r);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+}
+
+/* Strikið undir dæminu */
+.undirstrikad { border-bottom: 4px solid #222; }
+
+/* Reitir sem barnið skrifar í */
+.rudi input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  text-align: center;
+  font: inherit;
+  outline: none;
+  padding: 0;
+}
+.rudi input:focus { background: #fff6c8; }
+
+/* Geymslureitir (tugur sem er geymdur), litlir og rauðir efst */
+.geymsla input {
+  font-size: 1.4rem;
+  color: #d23b3b;
+  height: 60%;
+  align-self: flex-end;
+  border-bottom: 2px dotted #e8a0a0;
+}
+
+/* Svarreitir */
+.svarreitur input { color: #1e6fb8; }
+
+#svar-form { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+
+.skilabod { font-size: 1.6rem; min-height: 2em; margin-top: 20px; }
+.rett { color: #1a9c3c; }
+.rangt { color: #d23b3b; }

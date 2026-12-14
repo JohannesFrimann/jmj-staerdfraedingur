@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stærðfræðileikur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Upphafsskjár: velja erfiðleikastig -->
+  <section id="valmynd" class="skjar">
+    <h1>Stærðfræðileikur</h1>
+    <p>Veldu erfiðleikastig</p>
+    <div id="stig-hnappar"></div>
+  </section>
+
+  <!-- Leikskjár -->
+  <section id="leikur" class="skjar falid">
+    <header class="efst">
+      <button id="til-baka" class="litill-hnappur">← Til baka</button>
+      <span id="stig-nafn"></span>
+      <span>Stig: <strong id="stig-fjoldi">0</strong></span>
+    </header>
+
+    <!-- Dæmið, skrifað eins og á blaði -->
+    <form id="svar-form" autocomplete="off">
+      <div class="blad">
+        <div id="daemi" class="daemi"></div>
+      </div>
+      <button type="submit" class="hnappur">Svara</button>
+    </form>
+
+    <p id="skilabod" class="skilabod"></p>
+  </section>
+
+  <script src="game.js"></script>
+</body>
+</html>
